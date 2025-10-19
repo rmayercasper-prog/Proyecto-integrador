@@ -1,0 +1,4 @@
+# Mysql-Connector
+URL=jdbc:mysql://localhost:3306/biblioteca_db
+USERNAME=root
+PASSWORD=MayerA123
